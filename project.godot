@@ -11,8 +11,15 @@ config_version=5
 [application]
 
 config/name="Sentinel"
+run/main_scene="uid://c8d4lx00cigwp"
 config/features=PackedStringArray("4.5", "GL Compatibility")
 config/icon="res://assets/logos/icon.svg"
+
+[autoload]
+
+Data="*res://modules/Utils/global/Data.gd"
+GlobalLogger="*res://modules/Utils/global/Logger.gd"
+Sentinel="*res://core/global/Sentinel.gd"
 
 [rendering]
 
